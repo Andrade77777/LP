@@ -1,0 +1,11 @@
+file 'temp_images/slide_000.png'
+duration 5
+file 'temp_images/slide_001.png'
+duration 5
+file 'temp_images/slide_013.png'
+duration 5
+file 'temp_images/slide_014.png'
+duration 5
+file 'temp_images/slide_015.png'
+duration 5
+file 'temp_images/slide_015.png'

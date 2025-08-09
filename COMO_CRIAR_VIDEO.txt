@@ -1,0 +1,57 @@
+
+# 🎬 COMO CRIAR O VÍDEO MANUALMENTE
+
+## 🥇 OPÇÃO 1: POWERPOINT (RECOMENDADA)
+
+1. **Abra o PowerPoint**
+2. **Crie uma nova apresentação**
+3. **Para cada slide:**
+   - Clique em "Inserir" → "Imagem"
+   - Selecione as imagens da pasta 'temp_images/'
+   - Ajuste para preencher todo o slide
+4. **Configure transições:**
+   - Selecione todos os slides
+   - Vá em "Transições" → "Dissolver"
+   - Configure "Após" com a duração de cada slide
+5. **Exporte como vídeo:**
+   - Arquivo → Exportar → Criar Vídeo
+   - Resolução: 1920x1080
+   - FPS: 30
+   - Salve como MP4
+
+## 🥈 OPÇÃO 2: CANVA (ONLINE GRATUITO)
+
+1. Acesse: https://www.canva.com/
+2. Crie uma nova apresentação
+3. Faça upload das imagens da pasta 'temp_images/'
+4. Configure transições automáticas
+5. Exporte como vídeo MP4
+
+## 📋 DURAÇÃO DOS SLIDES
+
+- **Slides 1-2:** 4-3 segundos (introdução)
+- **Slides 3-10:** 5 segundos (seções principais)
+- **Slides 11-13:** 4 segundos (funcionalidades)
+- **Slides 14-15:** 6-8 segundos (resultados/valor)
+- **Slide 16:** 5 segundos (CTA final)
+
+**Total: 78 segundos (1 minuto e 18 segundos)**
+
+## 🎯 RESULTADO FINAL
+
+- **Duração:** 1 minuto e 18 segundos
+- **Qualidade:** Full HD (1920x1080)
+- **Formato:** MP4 otimizado
+- **Uso:** Portfolio, redes sociais, Fiverr
+
+## 📁 ARQUIVOS PRONTOS
+
+As imagens estão na pasta 'temp_images/' com os nomes:
+- slide_000.png até slide_015.png
+
+## 🚀 DICAS
+
+- Use transições suaves (dissolver, fade)
+- Mantenha consistência visual
+- Evite transições muito chamativas
+- Use música de fundo suave (opcional)

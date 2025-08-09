@@ -1,0 +1,40 @@
+
+# 🎬 INSTRUÇÕES PARA CRIAR VÍDEO MANUALMENTE
+
+## Opção 1: Usando Windows Movie Maker ou similar
+1. Abra o Windows Movie Maker ou outro editor de vídeo
+2. Importe as imagens da pasta 'temp_images/'
+3. Configure duração de cada slide conforme abaixo
+4. Exporte como MP4 1920x1080
+
+## Opção 2: Usando PowerPoint
+1. Abra o PowerPoint
+2. Crie slides com as imagens
+3. Configure transições automáticas
+4. Exporte como vídeo MP4
+
+## Opção 3: Online (gratuito)
+1. Acesse: https://www.animaker.com/ ou similar
+2. Faça upload das imagens
+3. Configure duração e transições
+4. Exporte o vídeo
+
+## Duração de cada slide:
+Slide 1: 4 segundos
+Slide 2: 3 segundos
+Slide 3: 5 segundos
+Slide 4: 5 segundos
+Slide 5: 5 segundos
+Slide 6: 5 segundos
+Slide 7: 5 segundos
+Slide 8: 5 segundos
+Slide 9: 5 segundos
+Slide 10: 5 segundos
+Slide 11: 4 segundos
+Slide 12: 4 segundos
+Slide 13: 4 segundos
+Slide 14: 6 segundos
+Slide 15: 8 segundos
+Slide 16: 5 segundos
+
+Total: 78 segundos

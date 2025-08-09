@@ -1,0 +1,13 @@
+file 'gig_images/01-hero-section-gig.png'
+duration 5
+file 'gig_images/04-dashboard-section-gig.png'
+duration 5
+file 'gig_images/06-pricing-section-gig.png'
+duration 5
+file 'gig_images/05-testimonials-section-gig.png'
+duration 5
+file 'gig_images/02-features-section-gig.png'
+duration 5
+file 'gig_images/03-benefits-section-gig.png'
+duration 5
+file 'gig_images/03-benefits-section-gig.png'
